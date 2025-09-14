@@ -1,0 +1,168 @@
+# Voice-Activated AI Chatbot - Setup Instructions
+
+## Overview
+This is a voice-activated AI chatbot built with Python that can respond to voice commands, search Wikipedia, open websites, perform system commands, and more.
+
+## Prerequisites
+- Python 3.8 or above
+- Microphone (for voice input)
+- Speakers or headphones (for voice output)
+- Internet connection (for Wikipedia searches and web browsing)
+
+## Setup Instructions
+
+### 1. Virtual Environment Setup
+The project uses a virtual environment that has been pre-configured. The environment is located in the `.venv` folder.
+
+### 2. Dependencies Installation
+All required dependencies have been installed:
+- speech_recognition (for speech-to-text conversion)
+- pyttsx3 (for text-to-speech functionality)
+- wikipedia-api (for Wikipedia integration)
+- pyaudio (for microphone access)
+
+### 3. Running the Chatbot
+To run the chatbot, use the following command in the terminal:
+```
+C:/Users/surji/Desktop/Chat-Bot/.venv/Scripts/python.exe voice_chatbot.py
+```
+
+## Features
+
+### Core Functionalities
+1. **Voice Recognition**: Converts speech to text using Google's speech recognition
+2. **Text-to-Speech**: Responds with voice using pyttsx3
+3. **Time-based Greetings**: Greets users based on the time of day
+4. **Wikipedia Search**: Searches and reads Wikipedia summaries
+5. **Website Opening**: Opens popular websites in the default browser
+6. **System Commands**: Handles shutdown, restart, lock, and sleep commands (with safety delays)
+7. **Note Taking**: Allows users to take and read notes
+8. **Basic Calculator**: Performs simple mathematical calculations
+9. **Jokes**: Tells random jokes for entertainment
+10. **Reminders**: Basic reminder functionality
+
+### Supported Voice Commands
+
+#### Time and Date
+- "What time is it?"
+- "What's the date today?"
+
+#### Wikipedia Search
+- "Search Wikipedia for [topic]"
+- "Wikipedia [topic]"
+
+#### Website Navigation
+- "Open Google"
+- "Open YouTube"
+- "Open Facebook"
+- "Open Twitter"
+- "Open Instagram"
+- "Open LinkedIn"
+- "Open GitHub"
+- "Open Stack Overflow"
+
+#### System Commands (Use with caution)
+- "Shutdown computer"
+- "Restart computer"
+- "Lock computer"
+- "Sleep computer"
+
+#### Note Management
+- "Take note [your note]"
+- "Write note [your note]"
+- "Read notes"
+- "Show notes"
+
+#### Entertainment
+- "Tell me a joke"
+
+#### Calculations
+- "Calculate 2 plus 2"
+- "What is 10 times 5?"
+
+#### Reminders
+- "Remind me to [task]"
+- "Set reminder [task]"
+
+#### Conversation
+- "Hello" / "Hi" / "Hey"
+- "How are you?"
+- "What's your name?"
+
+#### Exit Commands
+- "Exit" / "Quit" / "Goodbye" / "Bye" / "Stop"
+
+## Usage Tips
+
+1. **Clear Speech**: Speak clearly and at a moderate pace
+2. **Microphone Setup**: Ensure your microphone is working and positioned correctly
+3. **Background Noise**: Use in a quiet environment for better recognition
+4. **Internet Connection**: Required for Wikipedia searches and voice recognition
+5. **Safety Features**: System commands have built-in delays for safety
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Microphone Not Working**
+   - Check microphone permissions
+   - Ensure microphone is connected and working
+   - Test with other applications
+
+2. **Speech Recognition Errors**
+   - Check internet connection
+   - Speak more clearly
+   - Reduce background noise
+
+3. **Import Errors**
+   - Ensure you're using the correct Python environment
+   - Reinstall dependencies if needed
+
+4. **Voice Output Not Working**
+   - Check speaker/headphone connections
+   - Verify system audio settings
+
+### Error Handling
+The chatbot includes comprehensive error handling for:
+- Speech recognition failures
+- Internet connectivity issues
+- Unrecognized commands
+- System command safety
+
+## Customization
+
+### Adding New Commands
+To add new commands, modify the `process_command` method in the `VoiceActivatedChatbot` class.
+
+### Changing Voice Settings
+Modify the voice settings in the `__init__` method:
+- Change voice (male/female)
+- Adjust speech rate
+- Modify recognition sensitivity
+
+### Adding New Websites
+Add new websites to the `sites` dictionary in the `open_website` method.
+
+## Security Considerations
+
+1. **System Commands**: System shutdown/restart commands are disabled by default for safety
+2. **Calculator**: Only allows basic mathematical operations
+3. **Voice Recognition**: Uses Google's speech recognition service (requires internet)
+
+## File Structure
+```
+Chat-Bot/
+├── voice_chatbot.py          # Main chatbot application
+├── requirements.txt          # Python dependencies
+├── setup_instructions.txt    # This file
+├── instructions.txt          # Original project instructions
+└── .venv/                   # Virtual environment
+```
+
+## Development Notes
+
+- Built with Python 3.12.4
+- Uses object-oriented design for better code organization
+- Includes comprehensive error handling
+- Modular design allows easy feature additions
+- Cross-platform compatible (Windows focus for system commands)
